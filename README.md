@@ -39,3 +39,10 @@ While this is heavily dependent on my choices, you can expand it and change it a
 |Storyteller Line|IR Code|
 |----------------|----|
 |Star Wars: A New Hope| `[6066, 1459, 616, 1455, 641, 1456, 639, 473, 1644, 477, 1658, 462, 1674, 471, 1675, 1456, 589, 16876, 6070, 1455, 629, 1441, 634, 1463, 662, 450, 1666, 455, 1671, 449, 1687, 459, 1646, 1484, 581, 16779, 6043, 1483, 633, 1465, 631, 1440, 666, 446, 1670, 450, 1676, 471, 1665, 455, 1691, 1439, 606]` |
+
+## Future Ideas
+Hallmark has created an impressive technology with their Keepsake Storytellers. Each ornament is stand-alone and can work with any combination of other ornaments in the set. The tree topper is optional, but is the coordinator if it is. Without it, the protocol handles orchestration through the ornaments.
+
+Hallmark created a proprietary protocol to handle the interactions, timings, etc. From my research, this runs in the 2.4GHz spectrum. Theoretically, you should be able to perform a similar method to the [IR Signal Cloning](#cloning-the-signal), but would need some sort of SDR or compatible radio to eavesdrop on the communication. If you can do this, all you need is the "trigger" packet that an ornament sends to start the show. It should be the same packet each time and probably the same code send by each ornament, but one would be sufficient.
+
+If you have done this or know someone who has, let's talk. I'd love to create a trigger using this rather than an IR transmitter.
